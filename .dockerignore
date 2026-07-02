@@ -1,0 +1,13 @@
+.git
+.scannerwork
+coverage
+dist
+node_modules
+reports
+
+Dockerfile
+docker-compose*.yml
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
